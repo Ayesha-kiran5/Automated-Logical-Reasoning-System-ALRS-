@@ -117,6 +117,3 @@ You can also compile and run the program using:
 
 ---
 
-## Author
-
-* Your Name
